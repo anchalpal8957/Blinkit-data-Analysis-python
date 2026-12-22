@@ -28,7 +28,12 @@ Python, pandas, NumPy, Matplotlib, Seaborn, Jupyter Notebook
 
 ## Charts
 Pie charts (fat content, outlet size), bar charts (item type, outlet location, fat content by tier) and a line chart (establishment year).
-
+![Chart 1](download%201.png)
+![Chart 2](download%202.png)
+![Chart 3](download3.png)
+![Chart 4](download4.png)
+![Chart 5](download5.png)
+![Chart 6](download6.png)
 ## How to run
 1. Clone the repository.
 2. Install packages: `pip install pandas numpy matplotlib seaborn jupyter`
